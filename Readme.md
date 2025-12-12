@@ -2,7 +2,7 @@
 ### Using Independent Cascade Model, Naive Greedy, CELF Optimization & Monte Carlo Simulation  
 ---
 
-## 📌 Project Overview  
+##  Project Overview  
 This project implements **Influence Maximization**, a core problem in social network analysis.  
 The goal is to find the **best k users** (seed nodes) who maximize information spread across a network.
 
@@ -17,7 +17,7 @@ I implemented:
 
 ---
 
-## 🚀 Features  
+##  Features  
 - Full backend implementation of IC, Greedy, CELF  
 - Efficient Monte Carlo simulations  
 - Runtime speedup visualization (Naive vs CELF)  
@@ -27,5 +27,5 @@ I implemented:
 
 ---
 
-## 📂 Folder Structure
+
 
